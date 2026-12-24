@@ -1,7 +1,12 @@
-### Backend & AI Engineer
+Backend & AI Engineer at **Steppe Venture Builders** (Tashkent).  
+I build Python backends, background workers, and production LLM features.
 
-Building production Python backends and applied AI workflows at **Steppe Venture Builders** in Tashkent.
+**Selected work**
+- [Darstop](https://darstop.com) — Telegram Mini App gateway, Zoom attendance sync, and tutor payouts
+- [NERMAN](https://nerman.uz) — Marketplace API, ONNX background-removal workers, and 30 FPS video pipeline
+- [Sokin](https://getsokin.app) — Claude & Gemini AI Coach with behavioral context snapshots
+- **IELTSNeon** — Multi-provider LLM grading for IELTS & CEFR writing and speaking
 
-- **Production systems:** [Darstop](https://darstop.com) (FastAPI/aiogram gateway, Zoom & tutor payouts) · [NERMAN](https://nerman.uz) (DRF, self-hosted ONNX `u2net` workers, 30 FPS FFmpeg pipeline) · [Sokin](https://getsokin.app) (Claude/Gemini AI Coach) · **IELTSNeon** (multi-provider LLM grading)
-- **Core stack:** Python, FastAPI, Django, PostgreSQL, Redis, Celery · Claude / OpenAI / Gemini APIs, Structured Outputs, ONNX Runtime · Docker, pytest, mypy, Sentry
-- **Contact:** [LinkedIn](https://www.linkedin.com/in/khabib-toshev/) · [Telegram](https://t.me/habibtoshev) · [khabibtoshev@gmail.com](mailto:khabibtoshev@gmail.com)
+**Stack:** Python · FastAPI · Django · PostgreSQL · Redis · Celery · Claude / OpenAI / Gemini · ONNX Runtime
+
+[LinkedIn](https://www.linkedin.com/in/khabib-toshev/) · [Telegram](https://t.me/habibtoshev) · [khabibtoshev@gmail.com](mailto:khabibtoshev@gmail.com)
